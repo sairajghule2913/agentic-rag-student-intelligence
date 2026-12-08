@@ -1,0 +1,6 @@
+openai
+google-genai
+faiss-cpu
+pandas
+numpy
+scikit-learn
